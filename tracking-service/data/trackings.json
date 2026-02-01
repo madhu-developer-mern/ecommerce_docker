@@ -1,0 +1,34 @@
+[
+  {
+    "id": "track-1",
+    "orderId": "pay-1",
+    "status": "out_for_delivery",
+    "history": [
+      { "status": "created", "at": "2025-12-01T10:05:00.000Z" },
+      { "status": "packed", "at": "2025-12-01T12:00:00.000Z" },
+      { "status": "shipped", "at": "2025-12-02T08:30:00.000Z" },
+      { "status": "out_for_delivery", "at": "2025-12-03T09:15:00.000Z" }
+    ],
+    "createdAt": "2025-12-01T10:05:00.000Z"
+  },
+  {
+    "id": "track-2",
+    "orderId": "pay-2",
+    "status": "shipped",
+    "history": [
+      { "status": "created", "at": "2025-12-03T15:35:00.000Z" },
+      { "status": "packed", "at": "2025-12-03T17:00:00.000Z" },
+      { "status": "shipped", "at": "2025-12-04T09:00:00.000Z" }
+    ],
+    "createdAt": "2025-12-03T15:35:00.000Z"
+  },
+  {
+    "id": "track-3",
+    "orderId": "pay-3",
+    "status": "created",
+    "history": [
+      { "status": "created", "at": "2025-12-05T09:50:00.000Z" }
+    ],
+    "createdAt": "2025-12-05T09:50:00.000Z"
+  }
+]

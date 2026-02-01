@@ -1,0 +1,32 @@
+[
+  {
+    "id": "prod-headphones",
+    "title": "Noise-Cancelling Headphones",
+    "description": "Wireless over-ear with 30h battery life",
+    "price": 199.99
+  },
+  {
+    "id": "prod-keyboard",
+    "title": "Mechanical Keyboard",
+    "description": "Hot-swap TKL with RGB backlight",
+    "price": 119
+  },
+  {
+    "id": "prod-mug",
+    "title": "Insulated Travel Mug",
+    "description": "18oz stainless, leak-proof lid",
+    "price": 24.95
+  },
+  {
+    "id": "prod-lamp",
+    "title": "LED Desk Lamp",
+    "description": "Dimmable, USB-C phone charging port",
+    "price": 39.5
+  },
+  {
+    "id": "prod-backpack",
+    "title": "Everyday Backpack",
+    "description": "20L water-resistant with laptop sleeve",
+    "price": 89
+  }
+]

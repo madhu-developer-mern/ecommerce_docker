@@ -1,0 +1,42 @@
+*{box-sizing:border-box}
+body{font-family:"Segoe UI",Arial,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
+a{color:inherit}
+
+.app-header{background:linear-gradient(120deg,#0ea5e9,#6366f1);color:#fff;padding:18px 20px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.app-header h1{margin:4px 0 0;font-weight:700}
+.eyebrow{font-size:12px;opacity:.9;text-transform:uppercase;letter-spacing:.08em}
+.status-block{text-align:right;font-size:14px}
+.chip{background:rgba(255,255,255,0.15);padding:6px 10px;border-radius:999px;display:inline-block;margin-bottom:6px}
+.hidden{display:none}
+
+.layout{padding:16px;display:flex;flex-direction:column;gap:14px}
+.columns{display:flex;gap:14px;flex-wrap:wrap}
+.panel{background:#0b1221;border:1px solid #1f2937;border-radius:10px;padding:14px;box-shadow:0 10px 30px rgba(0,0,0,0.25)}
+.panel.slim{width:320px;min-width:280px}
+.panel.stretch{flex:1;min-width:320px}
+.panel-head{display:flex;align-items:baseline;gap:8px;margin-bottom:10px}
+.panel h2{margin:0;font-size:20px}
+.muted{color:#94a3b8;font-size:13px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.card{border:1px solid #1f2937;border-radius:8px;padding:12px;background:#0f172a}
+.card h3{margin:0 0 6px;font-size:16px}
+.price{font-weight:700;margin:6px 0}
+
+.list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.list li{background:#0f172a;border:1px solid #1f2937;padding:10px;border-radius:6px}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;background:#1d4ed8;color:#e0e7ff}
+
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.align-right{justify-content:flex-end}
+
+button{background:#0ea5e9;color:#0b1221;border:none;padding:9px 12px;border-radius:6px;cursor:pointer;font-weight:600;transition:transform .05s ease,opacity .1s ease}
+button:hover{transform:translateY(-1px);opacity:.95}
+button.secondary{background:#1f2937;color:#e2e8f0}
+button:disabled{opacity:.5;cursor:not-allowed;transform:none}
+
+.form{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+.form label{display:flex;flex-direction:column;font-size:14px;gap:4px}
+.form input{padding:9px 10px;border-radius:6px;border:1px solid #1f2937;background:#0f172a;color:#e2e8f0}
+
+.total{font-weight:700}

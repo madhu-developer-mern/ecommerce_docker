@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Alice Doe",
+    "email": "alice@example.com",
+    "password": "$2a$10$ouxk6Z2..zqluN5asru.R.SUD.qvdV1q9OQwxoZoDKmY81GATKhFG",
+    "id": "64b549c6-2471-4365-a51e-4373424bae23"
+  },
+  {
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "password": "$2a$10$7ktYBJOvoMDkzUbmax3jauucmq7At3YallSt2h44mu7dBBvmT3VdW",
+    "id": "d6686dcb-76ac-4ba6-8824-2d5d1da58f6f"
+  },
+  {
+    "name": "Charlie Lee",
+    "email": "charlie@example.com",
+    "password": "$2a$10$pD2BDI.q.CG/Gp465W.iAOuKE2uFCXWmlwM1.LySIst5LcUVpkLQ2",
+    "id": "0584ebb9-f5f1-434a-88c1-f892546a3768"
+  },
+  {
+    "id": "7a0d5312-9d9e-48e3-be9e-6c8f0e03a219",
+    "name": "madhu",
+    "email": "madhu.btt34@gmail.com",
+    "password": "$2a$10$oUkvePVAp1cnG0JXZQG32OW60dNKkomXnjPIKFsxeiYCMx9/gIMbW"
+  }
+]

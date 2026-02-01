@@ -1,0 +1,33 @@
+{
+  "64b549c6-2471-4365-a51e-4373424bae23": [
+    {
+      "id": "cart-1",
+      "productId": "prod-headphones",
+      "qty": 1
+    },
+    {
+      "id": "cart-2",
+      "productId": "prod-mug",
+      "qty": 2
+    }
+  ],
+  "d6686dcb-76ac-4ba6-8824-2d5d1da58f6f": [
+    {
+      "id": "cart-3",
+      "productId": "prod-keyboard",
+      "qty": 1
+    },
+    {
+      "id": "cart-4",
+      "productId": "prod-backpack",
+      "qty": 1
+    }
+  ],
+  "0584ebb9-f5f1-434a-88c1-f892546a3768": [
+    {
+      "id": "cart-5",
+      "productId": "prod-lamp",
+      "qty": 1
+    }
+  ]
+}

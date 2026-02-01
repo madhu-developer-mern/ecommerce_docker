@@ -1,0 +1,84 @@
+[
+  {
+    "id": "pay-1",
+    "userId": "64b549c6-2471-4365-a51e-4373424bae23",
+    "amount": 249.89,
+    "cart": [
+      {
+        "productId": "prod-headphones",
+        "qty": 1,
+        "price": 199.99
+      },
+      {
+        "productId": "prod-mug",
+        "qty": 2,
+        "price": 24.95
+      }
+    ],
+    "status": "paid",
+    "createdAt": "2025-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "pay-2",
+    "userId": "d6686dcb-76ac-4ba6-8824-2d5d1da58f6f",
+    "amount": 208,
+    "cart": [
+      {
+        "productId": "prod-keyboard",
+        "qty": 1,
+        "price": 119
+      },
+      {
+        "productId": "prod-backpack",
+        "qty": 1,
+        "price": 89
+      }
+    ],
+    "status": "paid",
+    "createdAt": "2025-12-03T15:30:00.000Z"
+  },
+  {
+    "id": "pay-3",
+    "userId": "0584ebb9-f5f1-434a-88c1-f892546a3768",
+    "amount": 39.5,
+    "cart": [
+      {
+        "productId": "prod-lamp",
+        "qty": 1,
+        "price": 39.5
+      }
+    ],
+    "status": "paid",
+    "createdAt": "2025-12-05T09:45:00.000Z"
+  },
+  {
+    "id": "8da5950c-6f1b-40ce-b573-a67098f7d86f",
+    "userId": "7a0d5312-9d9e-48e3-be9e-6c8f0e03a219",
+    "amount": 119,
+    "cart": [
+      {
+        "id": "prod-keyboard",
+        "name": "Mechanical Keyboard",
+        "price": 119,
+        "qty": 1
+      }
+    ],
+    "status": "paid",
+    "createdAt": "2026-02-01T11:55:34.186Z"
+  },
+  {
+    "id": "a1376c40-b8c0-48bc-82cd-93342f5b6205",
+    "userId": "7a0d5312-9d9e-48e3-be9e-6c8f0e03a219",
+    "amount": 119,
+    "cart": [
+      {
+        "id": "prod-keyboard",
+        "name": "Mechanical Keyboard",
+        "price": 119,
+        "qty": 1
+      }
+    ],
+    "status": "paid",
+    "createdAt": "2026-02-01T11:55:47.503Z"
+  }
+]
